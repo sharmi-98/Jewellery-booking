@@ -1,0 +1,59 @@
+.payment {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: var(--home-white);
+  padding: 30px;
+  border-radius: 20px;
+  width: 350px;
+  text-align: var(--text-align-last);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.total {
+  font-size: 20px;
+  color: var(--primary-color);
+  margin: 15px 0;
+}
+
+.payBtn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(
+    135deg,
+    var(--primary-color),
+    var(--secondary-color)
+  );
+  color: var(--home-white);
+  cursor: var(--cursor-button);
+  margin-bottom: 10px;
+}
+
+.back {
+  background: none;
+  border: none;
+  cursor: var(--cursor-button);
+  color: var(--text-light);
+}

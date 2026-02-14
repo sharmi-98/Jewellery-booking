@@ -1,0 +1,80 @@
+.contactPage {
+  min-height: 100vh;
+  background: linear-gradient(to right, #fff0f0, #fff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.contactCard {
+  background: var(--card-color);
+  max-width: 900px;
+  width: 100%;
+  padding: 60px 40px;
+  border-radius: 25px;
+  text-align: var(--text-align-last);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+}
+
+.profile img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: var(--object-fit);
+  border: 6px solid var(--secondary-color);
+  margin-bottom: 16px;
+}
+
+.profile h3 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.profile p {
+  color: var(--text-light);
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.contacttitle {
+  margin-top: 40px;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.contacttitle span {
+  color: var(--primary-color);
+}
+
+.contactpara {
+  margin-top: 12px;
+  color: var(--text-light);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.contactGrid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.contactBox {
+  background: #ffb9bf;
+  padding: 26px 20px;
+  border-radius: 18px;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  cursor: var(--cursor-button);
+}
+
+.icon {
+  font-size: 26px;
+  color: var(--primary-color);
+}

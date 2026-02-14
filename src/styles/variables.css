@@ -1,0 +1,21 @@
+:root {
+  --primary-color: #d15b5b;
+  --secondary-color: #f08a8a;
+  --shopbtn-color:#d45c5c;
+  --background-color: beige;
+  --viewbtn-color:white;
+  --black-color:#222;
+  --card-color:white;
+  --home-white:white;
+
+  --text-light: #777;
+  --text-align-last: center;
+
+  --radius-lg: 25px;
+  --radius-sm: 10px;
+
+  --font-main: "Poppins", sans-serif;
+
+  --cursor-button:pointer;
+  --object-fit:cover;
+}

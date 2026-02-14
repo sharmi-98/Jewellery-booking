@@ -1,0 +1,80 @@
+.signup {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff3f3, #fffafa);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background: var(--card-color);
+  width: 420px;
+  padding: 40px 35px;
+  border-radius: 20px;
+  text-align: var(--text-align-last);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.card h2 span {
+  color: var(--primary-color);
+}
+
+.desc {
+  font-size: 14px;
+  color: var(--text-light);
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form input {
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--text-light);
+  font-size: 14px;
+  outline: none;
+}
+
+.form input:focus {
+  border-color: var(--secondary-color);
+}
+
+.signupBtn {
+  margin-top: 10px;
+  padding: 14px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #e96b6b, #f28a8a);
+  color: var(--home-white);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: var(--cursor-button);
+  box-shadow: 0 12px 25px rgba(233, 107, 107, 0.35);
+}
+
+.signupBtn:hover {
+  opacity: 0.95;
+}
+
+.loginText {
+  margin-top: 22px;
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+.loginText span {
+  color: var(--secondary-color);
+  cursor: var(--cursor-button);
+  font-weight: 500;
+}

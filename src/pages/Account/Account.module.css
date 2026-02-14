@@ -1,0 +1,79 @@
+.accountcard {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff7f5;
+}
+
+.card {
+  background: var(--card-color);
+  padding: 50px 60px;
+  border-radius: 25px;
+  text-align: var(--text-align-last);
+  height: 300px;
+  width: 500px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.card h2 span {
+  color: var(--primary-color);
+}
+
+.desc {
+  font-size: 15px;
+  color: var(--text-light);
+  line-height: 1.6;
+  margin-bottom: 35px;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.loginBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(135deg, #f27a7a, #e35b5b);
+  color: var(--card-color);
+  font-size: 15px;
+  font-weight: 500;
+  cursor: var(--cursor-button);
+  box-shadow: 0 8px 20px rgba(227, 91, 91, 0.4);
+}
+
+.createBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border-radius: 30px;
+  background: transparent;
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+  font-size: 15px;
+  font-weight: 500;
+  cursor: var(--cursor-button);
+}
+
+.loginBtn:hover {
+  opacity: 0.9;
+}
+
+.createBtn:hover {
+  background: var(--primary-color);
+  color: var(--card-color);
+}
